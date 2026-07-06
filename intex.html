@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>100 Razones ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="musica" loop>
+  <source src="assets/music/in-the-sea.mp3" type="audio/mp3">
+</audio>
+
+<div class="contenedor">
+
+  <!-- PORTADA -->
+  <section id="portada" class="portada">
+    <h3>Para la persona que más amo</h3>
+    <h1>100 Razones</h1>
+    <h2>por las que te amo</h2>
+    <p>Una pequeña parte de todo lo que siento por ti.</p>
+    <button id="abrir">Abrir el libro</button>
+  </section>
+
+  <!-- LIBRO -->
+  <section id="libro" class="libro oculto">
+
+    <div class="top">
+      <div class="barra">
+        <div id="progreso"></div>
+      </div>
+      <p id="contador">1 / 100</p>
+    </div>
+
+    <h2 id="titulo"></h2>
+    <p id="texto"></p>
+
+    <div class="nav">
+      <button id="prev">←</button>
+      <button id="next">→</button>
+    </div>
+
+    <button id="verCarta">💌 Ver carta final</button>
+  </section>
+
+</div>
+
+<!-- CARTA FINAL -->
+<section id="carta" class="carta oculto">
+  <div class="carta-box">
+
+    <h2>💌 Carta para ti</h2>
+
+    <p>
+    Mi amada Gabriela Monterrosa Silva:<br><br>
+
+    Hoy quiero escribirte esto para que nunca olvides lo importante que eres para mí.<br><br>
+
+    No siempre encuentro las palabras correctas para explicar lo que siento, pero sí tengo claro algo: te amo muchísimo. De una forma sincera, profunda y constante, de esas que no cambian con el tiempo ni con la distancia.<br><br>
+
+    Eres alguien muy especial en mi vida, y cada pensamiento hacia ti viene acompañado de cariño, admiración y gratitud por tenerte.<br><br>
+
+    Solo quería que lo supieras, que quedara claro, y que si algún día dudas, puedas volver a estas palabras y recordar que aquí hay alguien que te ama de verdad.<br><br>
+
+    Te amo muchísimo, Gabriela Monterrosa Silva.<br><br>
+
+    Y quiero que nunca lo olvides.<br><br>
+
+    Con todo mi cariño,<br>
+    kevin 💖
+    </p>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
